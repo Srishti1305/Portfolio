@@ -1,71 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Srishti | Developer Portfolio</title>
-
-<link rel="stylesheet" href="style.css">
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srishti Yadav | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
-
 <body>
 
-<header>
+  <!-- NAV -->
+  <nav>
+    <div class="logo">Srishti.</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#achievements">Coding</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="Resume.pdf" download class="nav-resume">Resume</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </nav>
 
-<nav>
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-terminal"></i>
+        CS Student &amp; Developer
+      </div>
+      <h1>Hello, I'm<br /><em>Srishti Yadav</em></h1>
+      <p class="hero-sub">Computer Science student passionate about problem solving, Data Structures &amp; building software.</p>
+      <div class="typing-wrapper">
+        <span id="typed-text"></span><span class="cursor">|</span>
+      </div>
+      <div class="btn-row">
+        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+        <a href="Resume.pdf" target="_blank" class="btn btn-ghost">View Resume</a>
+        <a href="Resume.pdf" download class="btn btn-ghost">Download CV</a>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <div class="hero-img-ring"></div>
+      <img src="user.jpeg" alt="Srishti Yadav" class="hero-img" />
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </header>
 
-<h2 class="logo">Srishti Yadav</h2>
+  <!-- ABOUT -->
+  <section id="about" class="reveal">
+    <div class="section-header">
+      <h2 class="section-title">About Me</h2>
+      <div class="divider"></div>
+    </div>
+    <p class="about-text">
+      I'm a B.Tech Computer Science student at <strong>UCER Prayagraj</strong> with a CGPA of <strong>8.59</strong>.
+      I'm focused on Data Structures and Algorithms, enjoy solving challenging problems on LeetCode and GFG,
+      and love building projects that solve real problems. Currently preparing for software engineering roles.
+    </p>
+  </section>
 
-<ul>
-<li><a href="#about">About</a></li>
-<li><a href="#education">Education</a></li>
-<li><a href="Resume.pdf" download>Resume</a></li>
-<li><a href="#skills">Skills</a></li>
-<li><a href="#achievements">Coding</a></li>
-<li><a href="#projects">Projects</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-
-</nav>
-
-
-<div class="hero">
-
-<div class="hero-text">
-
-<h1>Hello, I'm <span>Srishti Yadav</span></h1>
-
-<h2 class="typing"></h2>
-
-<p>
-Computer Science student passionate about problem solving,
-Data Structures and building software.
-</p>
-
-<a href="#projects" class="btn">Explore Projects</a>
-<a href="Resume.pdf" target="_blank" class="btn">View Resume</a>
-<a href="Resume.pdf" download class="btn">Download Resume</a>
-
-</div>
-
-
-<div class="hero-img">
-
-<img src="user.jpeg" alt="profile">
-
-</div>
-
-</div>
-
-</header>
-
-<section id="education" class="reveal">
+  <!-- EDUCATION -->
+  <section id="education" class="reveal">
     <div class="section-header">
       <h2 class="section-title">Education</h2>
       <div class="divider"></div>
@@ -92,192 +97,172 @@ Data Structures and building software.
     </div>
   </section>
 
-
-<section id="about" class="reveal">
-
-<h2>About Me</h2>
-
-<p>
-I am a Computer Science student focused on Data Structures and Algorithms.
-I enjoy solving challenging problems and building interesting projects.
-Currently preparing for software engineering roles.
-</p>
-
-</section>
-
-
-<section id="skills" class="reveal">
-
-<h2>Skills</h2>
-
-<div class="skills-container">
-
-<div class="skill-card">C++</div>
-<div class="skill-card">Data Structures</div>
-<div class="skill-card">Algorithms</div>
-<div class="skill-card">STL</div>
-<div class="skill-card">HTML</div>
-<div class="skill-card">CSS</div>
-<div class="skill-card">JavaScript</div>
-<div class="skill-card">Git</div>
-<div class="skill-card">GitHub</div>
-
-</div>
-
-</section>
-<section id="achievements" class="reveal">
-
-<h2>Coding Achievements</h2>
-
-<div class="achievement-container">
-
-<div class="ach-card">
-<h3>LeetCode</h3>
-<p>Problems Solved: 100+</p>
-<!-- <p>Leetcode Rating: 1484</p> -->
-</div>
-
-<div class="ach-card">
-<h3>GFG</h3>
-<p>Problems Solved: 100+</p>
-</div>
-
-<div class="ach-card">
-<h3>DSA Practice</h3>
-<p>Strong understanding of STL, recursion, and algorithms.</p>
-</div>
-
-</div>
-
-</section>
-
-
-<section id="projects" class="reveal">
-
-<h2>Projects</h2>
-
-<div class="project-container">
-
-
-<div class="project-card">
-
-<img src="translator.png">
-
-<div class="overlay">
-
-<h3>GPT-TranslateX</h3>
-
-<p>Translate text using Generative AI.</p>
-
-<a href="https://github.com/Srishti1305/GPT-TranslateX">GitHub</a>
-<a href="https://gpt-translatex.onrender.com/">Visit</a>
-
-</div>
-
-</div>
-
-
-<div class="project-card">
-
-<img src="tictactoe.png">
-
-<div class="overlay">
-
-<h3>XOXPlore</h3>
-
-<p>Interactive two player tic-tac-toe game.</p>
-
-<a href="https://github.com/Srishti1305/XOXPlore">GitHub</a>
-<a href="https://xox-plore.vercel.app/">Visit</a>
-
-</div>
-
-</div>
-
-
-<div class="project-card">
-
-<img src="travel.png">
-
-<div class="overlay">
-
-<h3>Voyage-Vista</h3>
-
-<p>Responsive travel agency frontend.</p>
-
-<a href="https://github.com/Srishti1305/Voyage-Vista">GitHub</a>
-<a href="https://voyage-vista-git-main-srishti1305s-projects.vercel.app/">Visit</a>
-
-</div>
-
-</div>
-
-
-</div>
-
-<!-- </section>
-<section id="youtube" class="reveal">
-
-<h2>YouTube Channel</h2>
-
-<div class="youtube-card">
-
-<h3>DSA Visualizations Channel</h3>
-
-<p>
-I create videos explaining sorting algorithms using visual animations to help understand algorithm behaviour step-by-step.
-</p>
-
-<p>Subscribers: 20+</p>
-
-<a href="YOUR_CHANNEL_LINK" target="_blank">Visit Channel</a>
-
-</div>
-
-</section> -->
-
-
-<section id="contact" class="reveal">
-
-<h2>Contact</h2>
-
-<p>Email : sristiy1301@gmail.com</p>
-
-<p>Mobile : <a href="tel:+917408203112">+91 7408203112</a></p>
-
-<p>Address : Prayagraj , UttarPradesh</p>
-
-<!-- <div class="social">
-
-<a href="https://github.com/Srishti1305" target="_blank">
-<i class="fab fa-github"></i>
-</a>
-
-<a href="https://linkedin.com/in/srishti1305" target="_blank">
-<i class="fab fa-linkedin"></i>
-</a>
-
-<a href="https://leetcode.com/Srishti1305" target="_blank">
-<i class="fas fa-code"></i>
-</a>
-
-</div> -->
-</section>
-
-
-<footer>
-
-<p>© 2026 Srishti Yadav</p>
-
-<p>
-<a href="https://github.com/Srishti1305">GitHub</a> |
-<a href="https://linkedin.com/in/srishti1305">LinkedIn</a> |
-<a href="https://leetcode.com/Srishti1305">LeetCode</a>
-</p>
-
-</footer>
-
-<script src="script.js"></script>
-
+  <!-- SKILLS -->
+  <section id="skills" class="reveal">
+    <div class="section-header">
+      <h2 class="section-title">Skills</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="skills-wrap">
+      <div class="skill-pill"><i class="fas fa-code"></i> C++</div>
+      <div class="skill-pill"><i class="fas fa-sitemap"></i> Data Structures</div>
+      <div class="skill-pill"><i class="fas fa-project-diagram"></i> Algorithms</div>
+      <div class="skill-pill"><i class="fas fa-layer-group"></i> STL</div>
+      <div class="skill-pill"><i class="fab fa-html5"></i> HTML</div>
+      <div class="skill-pill"><i class="fab fa-css3-alt"></i> CSS</div>
+      <div class="skill-pill"><i class="fab fa-js-square"></i> JavaScript</div>
+      <div class="skill-pill"><i class="fab fa-git-alt"></i> Git</div>
+      <div class="skill-pill"><i class="fab fa-github"></i> GitHub</div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="reveal">
+    <div class="section-header">
+      <h2 class="section-title">Coding Achievements</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="ach-grid">
+      <div class="ach-card">
+        <div class="ach-icon"><i class="fas fa-code"></i></div>
+        <h3>LeetCode</h3>
+        <div class="ach-num" data-count="100">0</div>
+        <p>Problems Solved</p>
+        <a href="https://leetcode.com/Srishti1305" target="_blank" class="ach-link">View Profile <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon"><i class="fas fa-laptop-code"></i></div>
+        <h3>GeeksForGeeks</h3>
+        <div class="ach-num" data-count="100">0</div>
+        <p>Problems Solved</p>
+        <a href="https://www.geeksforgeeks.org/" target="_blank" class="ach-link">View Profile <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="ach-card">
+        <div class="ach-icon"><i class="fas fa-brain"></i></div>
+        <h3>DSA Practice</h3>
+        <div class="ach-tags">
+          <span>STL</span>
+          <span>Recursion</span>
+          <span>Algorithms</span>
+        </div>
+        <p>Strong fundamentals across core topics</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="reveal">
+    <div class="section-header">
+      <h2 class="section-title">Projects</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="project-grid">
+
+      <div class="project-card">
+        <div class="project-thumb" style="--thumb-color:#7c3aed;">
+          <i class="fas fa-language"></i>
+        </div>
+        <div class="project-body">
+          <div class="project-tag">AI / GPT</div>
+          <h3>GPT-TranslateX</h3>
+          <p>Translate text across languages using Generative AI — powered by GPT for accurate, multilingual translations.</p>
+          <div class="project-tech">
+            <span>JavaScript</span><span>Node.js</span><span>OpenAI API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Srishti1305/GPT-TranslateX" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://gpt-translatex.onrender.com/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-thumb" style="--thumb-color:#059669;">
+          <i class="fas fa-gamepad"></i>
+        </div>
+        <div class="project-body">
+          <div class="project-tag">Game</div>
+          <h3>XOXPlore</h3>
+          <p>Interactive two-player tic-tac-toe game with smooth animations and clean game logic built from scratch.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Srishti1305/XOXPlore" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://xox-plore.vercel.app/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-thumb" style="--thumb-color:#b45309;">
+          <i class="fas fa-plane-departure"></i>
+        </div>
+        <div class="project-body">
+          <div class="project-tag">Frontend</div>
+          <h3>Voyage-Vista</h3>
+          <p>Responsive travel agency frontend with a beautiful, modern design built with HTML and CSS.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>Responsive</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Srishti1305/Voyage-Vista" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://voyage-vista-git-main-srishti1305s-projects.vercel.app/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="reveal">
+    <div class="section-header">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <span>Email</span>
+          <strong>sristiy1301@gmail.com</strong>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+        <div>
+          <span>Mobile</span>
+          <strong><a href="tel:+917408203112">+91 7408203112</a></strong>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div>
+          <span>Location</span>
+          <strong>Prayagraj, Uttar Pradesh</strong>
+        </div>
+      </div>
+    </div>
+    <div class="social-row">
+      <a href="https://github.com/Srishti1305" target="_blank" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://linkedin.com/in/srishti1305" target="_blank" class="social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="https://leetcode.com/Srishti1305" target="_blank" class="social-btn"><i class="fas fa-code"></i> LeetCode</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 <strong>Srishti Yadav</strong> — Designed &amp; Built with ❤️</p>
+    <div class="footer-links">
+      <a href="https://github.com/Srishti1305" target="_blank">GitHub</a>
+      <span>·</span>
+      <a href="https://linkedin.com/in/srishti1305" target="_blank">LinkedIn</a>
+      <span>·</span>
+      <a href="https://leetcode.com/Srishti1305" target="_blank">LeetCode</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
