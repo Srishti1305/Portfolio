@@ -162,27 +162,59 @@ transition:0.8s ease;
 opacity:1;
 transform:translateY(0);
 }
-.education-container{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
 }
 
-.edu-card{
-background:#1e293b;
-padding:25px;
-border-radius:10px;
-transition:0.3s;
+.edu-card {
+  background: var(--card);
+  border: 0.5px solid var(--border);
+  border-radius: 16px;
+  padding: 1.6rem;
+  transition: border-color 0.25s, transform 0.25s;
 }
 
-.edu-card:hover{
-transform:translateY(-8px);
-background:#38bdf8;
-color:black;
+.edu-card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-4px);
 }
 
-.edu-card h3{
-margin-bottom:10px;
+.edu-card .year {
+  font-size: 0.73rem;
+  color: var(--accent);
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.edu-card h3 {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.edu-card .inst {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.edu-card .grade {
+  display: inline-block;
+  background: rgba(110, 231, 183, 0.1);
+  border: 0.5px solid rgba(110, 231, 183, 0.28);
+  color: var(--accent2);
+  font-size: 0.78rem;
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-weight: 500;
 }
 #contact a{
 color:#38bdf8;
