@@ -46,8 +46,8 @@
         </p>
         <div class="hero-buttons">
           <a href="#projects" class="btn btn-primary">View Projects</a>
-          
-          <a href="Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+          <!-- Put your resume PDF in the same folder and name it resume.pdf -->
+          <a href="resume.pdf" class="btn btn-outline" download>Download Resume</a>
         </div>
         <div class="socials">
           <a href="https://github.com/Srishti1305" target="_blank" rel="noopener">GitHub</a>
@@ -58,9 +58,9 @@
       </div>
 
       <div class="hero-visual">
-       
+        <!-- Put your photo in the same folder and name it profile.jpg -->
         <div class="photo-frame">
-          <img src="user.jpeg" alt="Srishti Yadav" class="profile-photo"
+          <img src="profile.jpg" alt="Srishti Yadav" class="profile-photo"
                onerror="this.remove(); document.querySelector('.photo-fallback').style.display='grid';" />
           <span class="photo-fallback">SY</span>
         </div>
@@ -137,8 +137,10 @@
       <div class="projects-grid">
 
         <article class="project-card reveal">
-          <!-- Optional: replace the div below with <img src="images/voyagevista.png" alt="VoyageVista"> -->
-          <div class="project-thumb thumb-voyage">✈️</div>
+          <!-- Screenshot: images/voyagevista.png (shows the emoji card until the image exists) -->
+          <div class="project-thumb thumb-voyage" data-fallback="✈️">
+            <img src="images/voyagevista.png" alt="VoyageVista screenshot" onerror="this.parentElement.classList.add('no-img'); this.remove();" />
+          </div>
           <div class="project-body">
             <h3>VoyageVista</h3>
             <p>
@@ -157,7 +159,10 @@
         </article>
 
         <article class="project-card reveal">
-          <div class="project-thumb thumb-translate">🌐</div>
+          <!-- Screenshot: images/gpt-translatex.png -->
+          <div class="project-thumb thumb-translate" data-fallback="🌐">
+            <img src="translator.png" alt="GPT TranslateX screenshot" onerror="this.parentElement.classList.add('no-img'); this.remove();" />
+          </div>
           <div class="project-body">
             <h3>GPT TranslateX</h3>
             <p>
@@ -177,7 +182,10 @@
         </article>
 
         <article class="project-card reveal">
-          <div class="project-thumb thumb-xox">⭕❌</div>
+          
+          <div class="project-thumb thumb-xox" data-fallback="⭕❌">
+            <img src="tictactoe.png" alt="XOXPlore screenshot" onerror="this.parentElement.classList.add('no-img'); this.remove();" />
+          </div>
           <div class="project-body">
             <h3>XOXPlore</h3>
             <p>
