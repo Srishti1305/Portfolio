@@ -192,10 +192,24 @@ a { color: inherit; text-decoration: none; }
 .hero-text { color: var(--muted); max-width: 520px; margin-bottom: 28px; }
 
 .hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 26px; }
+.socials { display: flex; gap: 14px; flex-wrap: wrap; }
+.socials a {
+  display: flex; align-items: center; gap: 8px;
+  color: var(--muted); font-size: 0.9rem;
+  padding: 8px 14px; border: 1px solid var(--border); border-radius: 30px;
+  background: var(--card); transition: color 0.2s, border-color 0.2s, transform 0.2s;
+}
+.socials a:hover { color: var(--accent-2); border-color: var(--accent-2); transform: translateY(-2px); }
 
-.socials { display: flex; gap: 20px; }
-.socials a { color: var(--muted); font-size: 0.9rem; border-bottom: 1px dashed var(--muted); }
-.socials a:hover { color: var(--accent-2); border-color: var(--accent-2); }
+.icon {
+  width: 18px; height: 18px; display: inline-block; background: currentColor;
+  -webkit-mask: var(--src) center / contain no-repeat; mask: var(--src) center / contain no-repeat;
+}
+.icon-github   { --src: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/github.svg"); }
+.icon-linkedin { --src: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/linkedin.svg"); }
+.icon-leetcode { --src: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/leetcode.svg"); }
+.icon-gmail    { --src: url("https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/gmail.svg"); }
+
 
 .hero-visual { display: flex; flex-direction: column; align-items: center; }
 
