@@ -118,3 +118,27 @@ document.getElementById("contactForm").addEventListener("submit", (e) => {
 
 // ===== FOOTER YEAR =====
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// ===== CERTIFICATE POPUP =====
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightboxImg");
+const lightboxMissing = document.getElementById("lightboxMissing");
+
+document.querySelectorAll(".cert-btn").forEach((btn) =>
+  btn.addEventListener("click", () => {
+    document.getElementById("lightboxTitle").textContent = btn.dataset.title;
+    lightboxImg.style.display = "";
+    lightboxMissing.style.display = "none";
+    lightboxImg.onerror = () => {
+      lightboxImg.style.display = "none";
+      lightboxMissing.style.display = "block";
+    };
+    lightboxImg.src = btn.dataset.img;
+    lightbox.classList.add("open");
+  })
+);
+
+function closeLightbox() { lightbox.classList.remove("open"); }
+document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLightbox(); });
