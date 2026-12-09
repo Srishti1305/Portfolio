@@ -213,9 +213,9 @@
     <section class="section" id="certifications">
       <h2 class="section-title reveal">Certifications &amp; Achievements</h2>
       <div class="cert-list">
-        <div class="cert reveal"><span class="cert-year">2026</span><div><h3>Cloud Computing</h3><p>NPTEL</p></div></div>
-        <div class="cert reveal"><span class="cert-year">2025</span><div><h3>Generative AI</h3><p>IBM Collaboration Program (stipend awarded)</p></div></div>
-        <div class="cert reveal"><span class="cert-year">2025</span><div><h3>Data Analytics with Python</h3><p>NPTEL</p></div></div>
+        <div class="cert reveal"><span class="cert-year">2026</span><div><h3>Cloud Computing</h3><p>NPTEL</p></div><button class="cert-btn" data-img="images/certs/nptel-cloud.jpg" data-title="Cloud Computing">View certificate</button></div>
+        <div class="cert reveal"><span class="cert-year">2025</span><div><h3>Generative AI</h3><p>IBM Collaboration Program (stipend awarded)</p></div><button class="cert-btn" data-img="images/certs/ibm-genai.jpg" data-title="Generative AI">View certificate</button></div>
+        <div class="cert reveal"><span class="cert-year">2025</span><div><h3>Data Analytics with Python</h3><p>NPTEL</p></div><button class="cert-btn" data-img="images/certs/nptel-python.jpg" data-title="Data Analytics with Python">View certificate</button></div>
         <div class="cert reveal"><span class="cert-year">2024</span><div><h3>Core Java</h3><p>UCER</p></div></div>
         <div class="cert reveal"><span class="cert-year">2026</span><div><h3>GATE CSE Qualified</h3><p>Score: 322</p></div></div>
         <div class="cert reveal"><span class="cert-year">2026</span><div><h3>Hackathons</h3><p>Participated in YUKTI 1.0 and UHACK 4.0</p></div></div>
@@ -239,6 +239,16 @@
   <footer class="footer">
     <p>© <span id="year"></span> Srishti Yadav · Built with HTML, CSS &amp; JavaScript</p>
   </footer>
+
+  <!-- Certificate popup -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-box">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+      <h3 id="lightboxTitle"></h3>
+      <img id="lightboxImg" alt="" />
+      <p class="lightbox-missing" id="lightboxMissing">Certificate image not added yet.</p>
+    </div>
+  </div>
 
   <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
